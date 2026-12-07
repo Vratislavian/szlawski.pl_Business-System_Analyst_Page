@@ -10,7 +10,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="manifest" href="assets/site.webmanifest">
-    <meta name="theme-color" content="#0d9488">
+    <meta name="theme-color" content="#f6f8fb">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -88,6 +88,17 @@
             border-radius: 999px;
             transition: background-color 0.2s ease, color 0.2s ease;
         }
+
+        nav a.nav-brand {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.7rem 0.25rem 0.6rem;
+            border-right: 1px solid var(--border);
+            border-radius: 999px 0 0 999px;
+            margin-right: 0.25rem;
+        }
+
+        nav a.nav-brand img { width: 28px; height: 28px; display: block; }
 
         nav a:hover {
             background-color: var(--accent-soft);
@@ -721,6 +732,13 @@
             line-height: 1.9;
         }
 
+        .footer-logo {
+            display: block;
+            width: 150px;
+            height: auto;
+            margin: 0 auto 1.5rem;
+        }
+
         .company-details span { white-space: nowrap; }
         .company-details .dot { margin: 0 0.5rem; color: var(--border-strong); }
         .footer-copy { margin-top: 0.5rem; color: var(--text-3); }
@@ -784,6 +802,7 @@
 
     <div class="container">
         <nav>
+            <a href="#home" class="nav-brand" aria-label="Konrad Szlawski - home"><img src="assets/logo-mark.png" alt="" width="28" height="28"></a>
             <a href="#home">Home</a>
             <a href="#skills">Services</a>
             <a href="#engagement">How We Work</a>
@@ -1112,6 +1131,7 @@
         </section>
 
         <div class="minimal-footer">
+            <img class="footer-logo" src="assets/logo.png" alt="Szlawski - Systems & Analysis, IT Consulting" width="520" height="704" loading="lazy">
             <div class="company-details">
                 <span>Konrad Szlawski</span><span class="dot">·</span><span>Sole proprietorship registered in Poland (CEIDG)</span><br>
                 <span>NIP: 8943182680</span><span class="dot">·</span><span>REGON: 521425207</span><span class="dot">·</span><span>Jelenia Góra / Wrocław / Remote</span>
