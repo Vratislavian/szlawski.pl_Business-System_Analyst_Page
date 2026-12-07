@@ -328,102 +328,192 @@
             font-weight: 500;
         }
         
-        /* About & Experience Timeline Section */
-        .about-summary {
+        /* Engagements Portfolio Section */
+        .section-lead {
             font-size: 1.05rem;
             color: var(--text-secondary);
-            line-height: 1.6;
+            max-width: 700px;
+            margin-bottom: 2.5rem;
+        }
+
+        .engagement-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 1.5rem;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.75rem 0;
             margin-bottom: 3rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px dashed var(--border-color);
         }
 
-        .about-summary p {
-            margin-bottom: 1rem;
+        .engagement-stats .metric-value {
+            font-size: 1.6rem;
         }
 
-        .about-summary p:last-child {
-            margin-bottom: 0;
+        .case-card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            transition: border-color 0.2s ease;
         }
 
-        .timeline {
-            display: flex;
-            flex-direction: column;
-            gap: 2.5rem;
+        .case-card:hover {
+            border-color: #444;
         }
 
-        .timeline-item {
-            padding-left: 1.5rem;
-            border-left: 1px solid var(--border-color);
-            position: relative;
-        }
-
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -4px;
-            top: 6px;
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background-color: #444;
-            transition: background-color 0.2s;
-        }
-
-        .timeline-item.current {
-            border-left-color: #555;
-        }
-
-        .timeline-item.current::before {
-            background-color: var(--accent-color);
-            box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
-        }
-
-        .timeline-header {
-            margin-bottom: 1rem;
-        }
-
-        .timeline-company {
-            font-size: 1.1rem;
-            font-weight: 500;
-            color: var(--text-primary);
+        .case-eyebrow {
             display: flex;
             justify-content: space-between;
-            align-items: baseline;
             flex-wrap: wrap;
             gap: 0.5rem;
-        }
-
-        .timeline-date {
-            font-size: 0.85rem;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
             color: var(--text-secondary);
-            font-weight: 400;
-            font-family: monospace;
+            margin-bottom: 0.75rem;
         }
 
-        .timeline-role {
+        .case-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .case-card h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin-bottom: 0.5rem;
+        }
+
+        .case-summary {
+            color: var(--text-secondary);
             font-size: 0.95rem;
-            color: var(--text-secondary);
-            margin-top: 0.2rem;
+            margin-bottom: 1.75rem;
         }
 
-        .timeline-bullets {
+        .case-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px dashed var(--border-color);
+        }
+
+        .case-columns h4 {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--text-primary);
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .case-columns p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .case-columns ul {
             list-style: none;
         }
 
-        .timeline-bullets li {
+        .case-columns li {
             font-size: 0.9rem;
             color: var(--text-secondary);
-            margin-bottom: 0.6rem;
+            margin-bottom: 0.5rem;
             display: flex;
             align-items: flex-start;
             line-height: 1.5;
         }
 
-        .timeline-bullets li::before {
-            content: "—";
+        .case-columns li::before {
+            content: "→";
             color: #555;
-            margin-right: 0.75rem;
+            margin-right: 0.6rem;
+        }
+
+        .case-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1.75rem;
+        }
+
+        .case-tag {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.65rem;
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            color: var(--text-secondary);
+        }
+
+        .subsection-title {
+            font-size: 1rem;
+            letter-spacing: 0.02em;
+            color: var(--text-primary);
+            margin-bottom: 1.2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .deliverables-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .deliverable {
+            border-left: 2px solid var(--border-color);
+            padding: 0.25rem 0 0.25rem 1rem;
+        }
+
+        .deliverable strong {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .deliverable span {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .domains-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .domain-card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 1.25rem 1.5rem;
+        }
+
+        .domain-card h4 {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .domain-card p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .background-note {
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
         }
 
         /* Footer & Contact Layout */
@@ -550,7 +640,7 @@
             <a href="#home">Home</a>
             <a href="#skills">Services</a>
             <a href="#engagement">How We Work</a>
-            <a href="#about">Experience</a>
+            <a href="#about">Engagements</a>
             <a href="#contact">Contact</a>
         </nav>
 
@@ -696,64 +786,100 @@
         </section>
 
         <section id="about">
-            <h2>Experience</h2>
+            <h2>Engagements & Domain Expertise</h2>
+            <p class="section-lead">I work as an external analysis partner: clients bring a business goal or a complex platform, and I deliver the specifications, integration designs and decisions their teams need to build it.</p>
 
-            <div class="about-summary">
-                <p>Since 2022 I have run my own consultancy, analyzing, designing, and evolving global digital platforms operating at scale. Before that, I spent several years as a business and system analyst in software and IT companies.</p>
-                <p>My services bridge the gap between business vision and technical implementation. I help organizations deliver clear requirements, aligned architecture, and efficient collaboration throughout the product lifecycle, minimizing development risks and maximizing the ROI of digital initiatives.</p>
+            <div class="engagement-stats">
+                <div class="metric-item">
+                    <div class="metric-value">Since 2017</div>
+                    <div class="metric-label">Business & system analysis</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">Since 2022</div>
+                    <div class="metric-label">Independent consultancy</div>
+                </div>
+                <div class="metric-item">
+                    <div class="metric-value">3</div>
+                    <div class="metric-label">Industries</div>
+                </div>
             </div>
 
-            <div class="timeline">
-                
-                <div class="timeline-item current">
-                    <div class="timeline-header">
-                        <div class="timeline-company">
-                            <span>Client engagement: QIAGEN</span>
-                            <span class="timeline-date">Apr 2022 — Present</span>
-                        </div>
-                        <div class="timeline-role">B2B consulting · Business & system analysis for global web platforms</div>
+            <article class="case-card">
+                <div class="case-eyebrow">
+                    <span>Featured engagement · Life sciences</span>
+                    <span class="case-status"><span class="badge-dot"></span> Ongoing since 2022</span>
+                </div>
+                <h3>QIAGEN — Global web platforms</h3>
+                <p class="case-summary">Business and system analysis for an international life sciences company's global digital platforms, delivered under a B2B consulting agreement.</p>
+
+                <div class="case-columns">
+                    <div>
+                        <h4>The challenge</h4>
+                        <p>Evolving enterprise web platforms that serve a global audience, where new business needs depend on integrations, data exchange and existing functionality.</p>
                     </div>
-                    <ul class="timeline-bullets">
-                        <li>Delivering functional and technical requirements that turn business objectives into implementable specifications.</li>
-                        <li>Designing and documenting system integrations and data exchange interfaces (REST APIs, middleware), with input into data architecture.</li>
-                        <li>Providing gap analyses and recommendations on system architecture and process optimization.</li>
-                        <li>Maintaining traceable requirements documentation that supports consistency and knowledge transfer across the project lifecycle.</li>
-                    </ul>
+                    <div>
+                        <h4>What I deliver</h4>
+                        <ul>
+                            <li>Functional and technical requirements</li>
+                            <li>Integration and interface designs (REST APIs, middleware)</li>
+                            <li>Gap analyses with architecture and process recommendations</li>
+                            <li>Traceable documentation for knowledge transfer</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-header">
-                        <div class="timeline-company">
-                            <span>Comarch</span>
-                            <span class="timeline-date">Aug 2021 — Mar 2022</span>
-                        </div>
-                        <div class="timeline-role">Business Analyst</div>
-                    </div>
-                    <ul class="timeline-bullets">
-                        <li>Facilitated workshops with client stakeholders to elicit and clarify business requirements and drive digital transformation initiatives.</li>
-                        <li>Analyzed and redesigned business workflows, creating process and system models using standard notations (BPMN, UML).</li>
-                        <li>Managed the product backlog: defined user stories, acceptance criteria, solution specifications, and prioritization strategies via Jira and Confluence.</li>
-                        <li>Executed system validation and functional testing of delivered solutions to ensure alignment with expected quality and scope.</li>
-                    </ul>
+                <div class="case-tags">
+                    <span class="case-tag">Requirements engineering</span>
+                    <span class="case-tag">System integrations</span>
+                    <span class="case-tag">Data architecture</span>
+                    <span class="case-tag">Enterprise web platforms</span>
                 </div>
+            </article>
 
-                <div class="timeline-item">
-                    <div class="timeline-header">
-                        <div class="timeline-company">
-                            <span>AddSecure Smart Transport</span>
-                            <span class="timeline-date">Jul 2017 — May 2021</span>
-                        </div>
-                        <div class="timeline-role">System Analyst</div>
-                    </div>
-                    <ul class="timeline-bullets">
-                        <li>Administered and configured enterprise systems in alignment with customer-specific requirements, including data migration and access control.</li>
-                        <li>Provided advanced technical support for corporate clients regarding fleet utilization, third-party billing, and operational reporting.</li>
-                        <li>Performed manual application testing, logged defects, and collaborated with clients to define remediation strategies and delivery timelines.</li>
-                        <li>Designed and delivered technical onboarding programs for management teams to ensure effective adoption of system functionalities.</li>
-                    </ul>
+            <h3 class="subsection-title">What clients receive</h3>
+            <div class="deliverables-grid">
+                <div class="deliverable">
+                    <strong>Specifications</strong>
+                    <span>Functional and technical requirements ready for development and QA.</span>
                 </div>
-
+                <div class="deliverable">
+                    <strong>Integration designs</strong>
+                    <span>Interfaces, data flows and API contracts between systems.</span>
+                </div>
+                <div class="deliverable">
+                    <strong>Process models</strong>
+                    <span>As-is and to-be workflows in BPMN and UML.</span>
+                </div>
+                <div class="deliverable">
+                    <strong>Gap analyses</strong>
+                    <span>Current-state review with prioritized recommendations.</span>
+                </div>
+                <div class="deliverable">
+                    <strong>Delivery-ready backlog</strong>
+                    <span>User stories, acceptance criteria and priorities in Jira and Confluence.</span>
+                </div>
+                <div class="deliverable">
+                    <strong>Validation & UAT</strong>
+                    <span>Checking that what was built matches what was agreed.</span>
+                </div>
             </div>
+
+            <h3 class="subsection-title">Domain knowledge</h3>
+            <div class="domains-grid">
+                <div class="domain-card">
+                    <h4>Life sciences & global web</h4>
+                    <p>Enterprise digital platforms, CMS ecosystems, integrations and data exchange at international scale.</p>
+                </div>
+                <div class="domain-card">
+                    <h4>Software & IT services</h4>
+                    <p>Stakeholder workshops, digital transformation, process redesign and backlog ownership.</p>
+                </div>
+                <div class="domain-card">
+                    <h4>Telematics & fleet management</h4>
+                    <p>Enterprise system configuration, data migration, access control, billing and operational reporting.</p>
+                </div>
+            </div>
+            <p class="background-note">Before founding my consultancy in 2022, I worked as a system analyst at AddSecure Smart Transport (2017–2021) and as a business analyst at Comarch (2021–2022).</p>
         </section>
 
         <section id="contact">
